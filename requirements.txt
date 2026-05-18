@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+numpy
+openai
+PyPDF2
+python-pptx
+kaleido
+matplotlib
